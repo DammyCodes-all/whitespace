@@ -1,3 +1,7 @@
 {
-  "recommendations": ["biomejs.biome", "bradlc.vscode-tailwindcss"]
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }
