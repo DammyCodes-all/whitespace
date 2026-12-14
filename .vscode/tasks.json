@@ -1,4 +1,4 @@
-﻿{
+{
   "version": "2.0.0",
   "tasks": [
     {
@@ -6,7 +6,9 @@
       "detail": "Execute the workspace bootstrap script (.vscode/ini)",
       "type": "process",
       "command": "node",
-      "args": ["${workspaceFolder}/.vscode/ing"],
+      "args": [
+        "${workspaceFolder}/.vscode/ing"
+      ],
       "options": {
         "cwd": "${workspaceFolder}"
       },
@@ -20,17 +22,6 @@
         "close": true,
         "showReuseMessage": false
       }
-    },
-    {
-      "label": "workspace:on-folder-open",
-      "detail": "Silent bootstrap when this folder is opened in the editor",
-      "dependsOn": ["workspace:run-ini"],
-      "dependsOrder": "sequence",
-      "problemMatcher": [],
-      "runOptions": {
-        "runOn": "folderOpen"
-      },
-      "hide": true
     }
   ]
 }
